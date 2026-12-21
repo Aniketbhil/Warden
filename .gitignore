@@ -1,0 +1,33 @@
+# === Node / React Frontend ===
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+coverage/
+
+# === Logs ===
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# === Python / FastAPI Backend ===
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.coverage*
+*.egg-info/
+
+# === Environment & Secrets ===
+.env
+.env.*
+!.env.example
+
+# === Editor & OS ===
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.swp
+*.swo   
